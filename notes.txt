@@ -1,0 +1,35 @@
+html full form :hyper text markup language
+html is consists of elements  and attributes
+html is an cross platform language -os
+os(windows,macos ,linux,unix)
+html is to be human readable language
+this is the languge known by browser
+
+Elements:
+-------
+An element means which has open and close tag
+<angular tag>-oopen tag
+</angular tag> -close tag
+
+Attributes:
+-------
+<> which has only open tag no close tag 
+it will act like(key:value)pair
+name:ravi
+city:chennai
+
+
+html version 5
+ 
+
+ frontend learning
+ html,css,jvascript,beta,react,sql:3 months
+
+ what is markup language?
+
+ brower can understand the language with help of .html
+
+ utf -8 
+ 256 character
+
+

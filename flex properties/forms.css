@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding:2px;
+
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aquamarine;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.containe{
+    width:100%;
+}
+.register-form{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius:15px ;
+    box-shadow:0px 0px 10px rgba(0,30,0,0.2) ;
+}
+.register-form label{
+    display:block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+.register-form input{
+    width:100%;
+    padding: 10px;
+    border-radius:10 px;
+    border: 1px soild #ccc;
+    font-size: 16px;
+
+}
+.register-form button{
+    background-color: darkorange;
+    padding: 12px;
+    width:100%;
+    margin-top: 5px;
+    color:white;
+    font-size:25px;
+    border-radius: 8px;
+
+}
+.register-form hover{
+    color: cadetblue;
+}

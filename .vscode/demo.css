@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(220, 24, 24);
+    margin: 10px;
+    display: grid;
+    grid-template-areas:
+    /* structure of the wedpage which is in human readable format-parent property */
+     'header header header'
+    'article nav ads'
+    "footer footer footer"
+    ;
+    grid-template-rows:100px 1fr 100px;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 100vh;
+    /* vh=view height */
+    grid: 2px;
+}
+header,footer,article,nav,div{
+    padding:15 px;
+    font-weight: 200;
+    border:2px;
+}
+/*  */
+#page-header{
+    grid-area:header ;
+}
+#page-footer{
+    grid-area:footer ;
+}
+#mainArticle{
+    grid-area:article;
+
+}
+#mainNav{
+    grid-area:nav;
+}
+#ads{
+    grid-area:ads;
+}

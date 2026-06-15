@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .cointainer{
+            display: flex;
+            /* main axis horizontally left to right */
+            justify-content:centre;
+            /* flex end,flex start,space evenly,space-around,*/
+            align-items: center;
+            height: 100px;
+            border: 2px solid rgb(223, 18, 18);
+            /*row,row reverse,column,column reverse*/
+            flex-direction: row-reverse;
+        }
+        .box{
+            width: 50px;
+            height: 50px;
+            border: 2px solid rgba(255, 0, 89, 0.855);
+            display: flex;
+            flex-direction:row-reverse;
+            justify-content:left;
+            background-color: aqua;
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+
+    </div>
+    
+</body>
+</html>
